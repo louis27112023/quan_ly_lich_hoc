@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "431092150969",
+    "project_id": "quanlylichhoc-32ebb",
+    "storage_bucket": "quanlylichhoc-32ebb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:431092150969:android:368db9b1e80d1a60c36168",
+        "android_client_info": {
+          "package_name": "com.example.quan_ly_lich_hoc"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAr_5IkipvnQ64Mo2WSU_6GdK9sH3cj1h4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

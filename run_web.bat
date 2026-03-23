@@ -1,0 +1,3 @@
+@echo off
+echo Dang chay app tren Chrome voi port 8080 (giu Settings)...
+flutter run -d chrome --web-port=8080
